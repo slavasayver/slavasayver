@@ -16,7 +16,6 @@
 | :--- | :--- | :--- | :--- |
 | **Check Save** | 100% оффлайн-трекер калорий, белка (1.6–2.2 г/кг) и 7-дневного тренда веса. Без подписок, серверов и рекламы. База 606+ продуктов, формула Миффлина–Сан-Жеора, локальные фото «До / После». | `JavaScript` `HTML` `Capacitor` `Android` | [Repo](https://github.com/slavasayver/check-save) · [Web](https://slavasayver.github.io/check-save/) · [Itch.io](https://slavasayver.itch.io/check-save) |
 | **Цвет твоей рубашки** | Сольный коммерческий 2D психологический хоррор про 07:30 утра и остановившееся время. Страница опубликована на Itch.io, демо в разработке. | `2D Game Dev` | [Itch.io](https://slavasayver.itch.io/) · [YouTube](https://www.youtube.com/@slavasayver) · [Telegram](https://t.me/slavasayver) |
-| **Семейная пасека** | Сайт и визуальная упаковка продукции для оффлайн-проекта пасеки. | `Web` `Print` | [На сайте](https://slavasayver.github.io/#work-title) |
 
 ---
 
