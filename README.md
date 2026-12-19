@@ -14,7 +14,7 @@
 
 | Проект | Суть | Стек | Ссылки |
 | :--- | :--- | :--- | :--- |
-| **Check Save** | 100% оффлайн-трекер калорий, белка (1.6–2.2 г/кг) и тренда веса (v1.1.0). Без серверов, рекламы и разрешения INTERNET. 606+ продуктов (342 в штуках/мерах), умный поиск, конструктор рецептов, «Как вчера», снимки целей, темп веса, фото «До / После», PWA оффлайн, 18 unit-тестов и SLSA-аттестация. | `JavaScript` `HTML` `PWA` `Capacitor` `Android` | [Repo](https://github.com/slavasayver/check-save) · [Web](https://slavasayver.github.io/check-save/) · [Itch.io](https://slavasayver.itch.io/check-save) |
+| **Check Save** | 100% оффлайн-трекер калорий, белка (1.6–2.2 г/кг) и тренда веса (v1.1.1). Без серверов, рекламы и разрешения INTERNET. 606+ продуктов (342 в штуках/мерах), умный поиск, конструктор рецептов, «Как вчера», снимки целей, темп веса, фото «До / После», PWA оффлайн, 18 unit-тестов и SLSA-аттестация. | `JavaScript` `HTML` `PWA` `Capacitor` `Android` | [Repo](https://github.com/slavasayver/check-save) · [Web](https://slavasayver.github.io/check-save/) · [Itch.io](https://slavasayver.itch.io/check-save) |
 | **Цвет твоей рубашки** | Сольный коммерческий 2D психологический хоррор / визуальная новелла про 07:30 утра и остановившееся время (18+, 4 концовки, RU/EN, демо в разработке). | `2D Game Dev` | [Itch.io](https://slavasayver.itch.io/color-of-your-shirt) · [YouTube](https://www.youtube.com/@slavasayver) · [Telegram](https://t.me/slavasayver) |
 
 ---
@@ -44,4 +44,4 @@
 
 ---
 
-**EN:** Vyacheslav Kuzmin (slavasayver) — software and 2D game developer from Kemerovo, Russia. Check Save — offline calorie and protein tracker (MIT, v1.1.0). *The Color of Your Shirt* — 2D psychological horror / visual novel (18+, in development). Contact: `slavasayver@gmail.com`.
+**EN:** Vyacheslav Kuzmin (slavasayver) — software and 2D game developer from Kemerovo, Russia. Check Save — offline calorie and protein tracker (MIT, v1.1.1). *The Color of Your Shirt* — 2D psychological horror / visual novel (18+, in development). Contact: `slavasayver@gmail.com`.
